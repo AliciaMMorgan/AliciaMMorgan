@@ -47,7 +47,7 @@ This repository connects strategy, execution, and real-world implementation of A
 
 ## External Recognition
 
-- TEDx Plano
+- TEDxPlano
 - Project Management Institute (PMI) Webinar
 - Emerson
 - Society of Women Engineers (SWE), WE23 Inspirational Insights Session
