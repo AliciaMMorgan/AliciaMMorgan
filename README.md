@@ -29,6 +29,12 @@ My work focuses on AI-enabled transformation, digital modernization, and cross-p
 
 If you're exploring my work:
 
+- [**AI Adoption Walkthrough**](https://alicia-m-morgan-ai-adoption.lovable.app/)
+→ A fictional walkthrough of how I approach AI adoption, from one workflow to enterprise
+
+- [**Governance & Execution Risk Review**](https://alicia-m-morgan-governance-review.lovable.app/)
+→ A fictional walkthrough of how I review governance and risk after launch
+
 - [**Innovation-In-Action**](https://github.com/AliciaMMorgan/Innovation-In-Action)  
   → AI workflows, agents, and governance tools for practical execution  
 
