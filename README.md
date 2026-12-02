@@ -104,9 +104,11 @@ This ecosystem moves from knowledge to execution to trust:
 
 ### 🔭 Currently Focused On
 
+### 🔭 Currently Focused On
+
 - **Enterprise AI Adoption & Strategic Enablement:** Governance-aware adoption, workflow modernization, and practical implementation across enterprise and mission-driven environments.
-- **Decision Intelligence & Telemetry:** Connecting cloud data pipelines (BigQuery/SQL) with executive BI decision layers (Tableau) for transformation oversight.
-- **Applied AI Architecture:** Building and documenting cross-industry agent prototypes in **Microsoft Azure AI Foundry**, including the Operational Excellence Toolkit’s Tableau dashboard sample.
+- **Translating Between Business and Technical Teams:** Helping business leaders and technical teams work from the same understanding so AI work reaches production and delivers value.
+- **Applied AI Architecture:** Building and documenting cross-industry agent prototypes in **Microsoft Azure AI Foundry**, including the Operational Excellence Toolkit.
 - **Mentorship & Community:** Supporting mission-driven teams with human-in-the-loop validation and responsible AI adoption.
 
 ## Featured Enterprise AI Adoption Work
