@@ -104,8 +104,6 @@ This ecosystem moves from knowledge to execution to trust:
 
 ### 🔭 Currently Focused On
 
-### 🔭 Currently Focused On
-
 - **Enterprise AI Adoption & Strategic Enablement:** Governance-aware adoption, workflow modernization, and practical implementation across enterprise and mission-driven environments.
 - **Translating Between Business and Technical Teams:** Helping business leaders and technical teams work from the same understanding so AI work reaches production and delivers value.
 - **Applied AI Architecture:** Building and documenting cross-industry agent prototypes in **Microsoft Azure AI Foundry**, including the Operational Excellence Toolkit.
